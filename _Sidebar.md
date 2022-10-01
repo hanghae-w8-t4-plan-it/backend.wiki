@@ -1,7 +1,4 @@
-# 
-
-[Home](https://github.com/hanghae-w8-t4-plan-it/backend/wiki)
-### 🔧 트러블슈팅
+# 🔧 트러블슈팅
 * [count() 값 Integer 타입으로 return 하기](https://github.com/hanghae-w8-t4-plan-it/backend/wiki/count()-%EA%B0%92-Integer-%ED%83%80%EC%9E%85%EC%9C%BC%EB%A1%9C-return-%ED%95%98%EA%B8%B0)
 * [dto null값 오류](https://github.com/hanghae-w8-t4-plan-it/backend/wiki/dto-null%EA%B0%92-%EC%98%A4%EB%A5%98)
 * [공동 1등 찾기](https://github.com/hanghae-w8-t4-plan-it/backend/wiki/%EA%B3%B5%EB%8F%99-1%EB%93%B1-%EC%B0%BE%EA%B8%B0)
