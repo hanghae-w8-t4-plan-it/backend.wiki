@@ -24,7 +24,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059347-7f696ac3-56a5-4961-bfab-8933e7e62dfb.png" width="47%"/>
 </center>
 
--> 개선 x
+-> 개선 x (Latency : 1650ms -> 1779ms)
 
 ***
 
@@ -34,7 +34,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059355-f303163a-6b53-4708-bfd4-591b07c1349d.png" width="47%"/>
 </center>
 
--> 개선 x
+-> 개선 x (Latency : 631ms -> 766ms)
 
 ***
 
@@ -44,7 +44,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059363-d390cbb7-efe3-4825-8d55-636ed351f883.png" width="47%"/>
 </center>
 
--> 개선 x
+-> 개선 x (Latency : 1120ms -> 1205ms)
 
 ***
 
@@ -54,7 +54,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059366-8c56ce91-b682-477b-9fb0-4a59b6012a04.png" width="47%"/>
 </center>
 
--> 개선
+-> 최대 속도는 확연한 개선 (Latency : 2325ms -> 1569ms)
 
 ***
 
@@ -64,7 +64,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059385-54d00de1-32c8-4954-8974-6c83d263207b.png" width="47%"/>
 </center>
 
--> 개선됨 
+-> 확연한 개선 (Latency : 1083ms -> 617ms)
 
 ***
 
@@ -74,7 +74,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059393-9a107256-a332-4096-9f01-2deaba219fda.png" width="47%"/>
 </center>
 
--> 개선 o
+-> 약간 개선 (Latency : 679ms -> 597ms)
 
 ***
 
@@ -84,7 +84,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059378-ddeaafb0-bceb-4d64-acd8-a67cefb06948.png" width="47%"/>
 </center>
 
--> 약간 개선
+-> 약간 개선 (Latency : 664ms -> 610ms)
 
 ***
 
@@ -94,7 +94,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059369-8087abed-d334-4a42-b6ad-da1add23b599.png" width="47%"/>
 </center>
 
--> 약간 개선
+-> 약간 개선 (Latency : 693ms -> 579ms)
 
 
 
