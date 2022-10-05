@@ -18,7 +18,7 @@ where절에 index를 적용하여 쿼리 성능을 개선함
 
 ***
 
-### Day탭 내 카테고리와 toDO 조회
+### Day탭 내 카테고리와 ToDo 조회
 <center class="half">
     <img src="https://user-images.githubusercontent.com/81502140/194059343-0520d829-e73a-48f8-a0be-bbc2000038c2.png" width="47%"/>
     <img src="https://user-images.githubusercontent.com/81502140/194059347-7f696ac3-56a5-4961-bfab-8933e7e62dfb.png" width="47%"/>
