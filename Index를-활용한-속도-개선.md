@@ -63,56 +63,72 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194279562-17c37cb5-1ef6-4336-8b53-ceafab056ef2.png" width="47%"/>
     <img src="https://user-images.githubusercontent.com/81502140/194279785-02f49666-02e5-4e56-bb3c-a7b73a4c9403.png" width="47%"/>
 </center>
+-> 확연한 개선 (Latency : 1120ms -> 894ms, Average : 579ms -> 380ms)
+
+## 1번 쿼리 - todo_list 조회
+![image](https://user-images.githubusercontent.com/108917552/194292301-bfe04a48-915d-4406-886e-94d6f84e2cf4.png)
+
 <center class="half">
     <img src="https://user-images.githubusercontent.com/81502140/194272689-a7692f8c-248d-47de-91e4-1aaa091b30ad.png" width="15%"/>
 ->
     <img src="https://user-images.githubusercontent.com/81502140/194272917-894cbb89-7ab2-4874-a1bb-df05eceb02ae.png" width="15%"/>
+</center>
+
+
+#### Query cost
+### index 제외 : 100.45
+
+### 단일 index
+1. member만 : 12.35<br>
+2. start_date만 : 109.61
+
+### 복합 index(2개)
+1. member, start_date : 3.41<br>
+2. start_date, member : 102.86
+
+## 2번 쿼리 - 달성 개수 조회(2번 join이 들어감)
+![image](https://user-images.githubusercontent.com/108917552/194293038-e5aabdc1-55a1-498d-be8f-3249f91fad08.png)
+
+<center class="half">
     <img src="https://user-images.githubusercontent.com/81502140/194273496-ccacf696-dd49-47aa-be9b-c7dd38eda9c3.png" width="15%"/>
 ->
     <img src="https://user-images.githubusercontent.com/81502140/194273685-d480a894-9836-4c6d-adf6-5fa0eb7869b7.png" width="15%"/>
+</center>
+
+#### Query cost
+* todo_list에서
+
+### index 제외 : 101.74
+
+### 단일 index
+1. member만 : 34.23<br>
+2. start_date만 : 113.64<br>
+3. member, start_date : 61.08
+
+### 복합 index(2개)
+1. member, start_date : 18.53<br>
+2. start_date, member : 67.75
+
+* todo에서
+
+### 단일 index(todo에서)
+4. is_achieved : 19.44(전체 상황에서 동일)
+
+
+## 3번 쿼리 - 좋아요 개수 조회(1번 join이 들어감)
+
+![image](https://user-images.githubusercontent.com/108917552/194293070-2ed8b8f8-5317-4abf-b77e-89d7c9a5c46d.png)
+
+<center class="half">
     <img src="https://user-images.githubusercontent.com/81502140/194273823-34d01866-64bc-461b-88e2-64e7b873e9b7.png" width="15%"/>
 ->
     <img src="https://user-images.githubusercontent.com/81502140/194273984-5154fe9a-b927-4162-9ce8-6b91b8aa263e.png" width="15%"/>
 </center>
 
-### test 상황
-### Query cost
-1번 쿼리 : todo_list 조회<br>
-
-1. index 제외 : 100.45
-
-### 단일 index
-2 - 1. member만 : 12.35<br>
-2 - 2. start_date만 : 109.61
-
-### 복합 index(2개)
-3 - 1. member, start_date : 3.41<br>
-3 - 2. start_date, member : 102.86
-
-2번 쿼리 : 달성 개수 조회(2번 joun이 들어감)
-todo_list에서<br>
-
-1. index 제외 : 101.74
-
-### 단일 index
-2 - 1. member만 : 34.23<br>
-2 - 2. start_date만 : 113.64<br>
-2 - 3. member, start_date : 61.08
-
-### 복합 index(2개)
-3 - 1. member, start_date : 18.53<br>
-3 - 2. start_date, member : 67.75
-
-todo에서
-### 단일 index
-4. is_achieved : 19.44(전체 상황에서 동일)
-
-3번 쿼리 : 좋아요 개수 조회(1번 joun이 들어감)
-
+#### Query cost
 todo_list에서는 위에 비용이 적은 복합 index(2개, member, start_date를 적용)
 1. index 제외 : 10.60
 
 ### 단일 index
 2. todo_list : 6.05
 
--> 확연한 개선 (Latency : 1120ms -> 894ms, Average : 579ms -> 380ms)
