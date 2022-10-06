@@ -69,9 +69,9 @@ where절에 index를 적용하여 쿼리 성능을 개선함
 ![image](https://user-images.githubusercontent.com/108917552/194292301-bfe04a48-915d-4406-886e-94d6f84e2cf4.png)
 
 <center class="half">
-    <img src="https://user-images.githubusercontent.com/81502140/194272689-a7692f8c-248d-47de-91e4-1aaa091b30ad.png" width="15%"/>
+    <img src="https://user-images.githubusercontent.com/81502140/194272689-a7692f8c-248d-47de-91e4-1aaa091b30ad.png" width="17%"/>
 ->
-    <img src="https://user-images.githubusercontent.com/81502140/194272917-894cbb89-7ab2-4874-a1bb-df05eceb02ae.png" width="15%"/>
+    <img src="https://user-images.githubusercontent.com/81502140/194272917-894cbb89-7ab2-4874-a1bb-df05eceb02ae.png" width="17%"/>
 </center>
 
 
@@ -90,9 +90,9 @@ where절에 index를 적용하여 쿼리 성능을 개선함
 ![image](https://user-images.githubusercontent.com/108917552/194293038-e5aabdc1-55a1-498d-be8f-3249f91fad08.png)
 
 <center class="half">
-    <img src="https://user-images.githubusercontent.com/81502140/194273496-ccacf696-dd49-47aa-be9b-c7dd38eda9c3.png" width="15%"/>
+    <img src="https://user-images.githubusercontent.com/81502140/194273496-ccacf696-dd49-47aa-be9b-c7dd38eda9c3.png" width="30%"/>
 ->
-    <img src="https://user-images.githubusercontent.com/81502140/194273685-d480a894-9836-4c6d-adf6-5fa0eb7869b7.png" width="15%"/>
+    <img src="https://user-images.githubusercontent.com/81502140/194273685-d480a894-9836-4c6d-adf6-5fa0eb7869b7.png" width="30%"/>
 </center>
 
 #### Query cost
@@ -120,9 +120,9 @@ where절에 index를 적용하여 쿼리 성능을 개선함
 ![image](https://user-images.githubusercontent.com/108917552/194293070-2ed8b8f8-5317-4abf-b77e-89d7c9a5c46d.png)
 
 <center class="half">
-    <img src="https://user-images.githubusercontent.com/81502140/194273823-34d01866-64bc-461b-88e2-64e7b873e9b7.png" width="15%"/>
+    <img src="https://user-images.githubusercontent.com/81502140/194273823-34d01866-64bc-461b-88e2-64e7b873e9b7.png" width="33%"/>
 ->
-    <img src="https://user-images.githubusercontent.com/81502140/194273984-5154fe9a-b927-4162-9ce8-6b91b8aa263e.png" width="15%"/>
+    <img src="https://user-images.githubusercontent.com/81502140/194273984-5154fe9a-b927-4162-9ce8-6b91b8aa263e.png" width="33%"/>
 </center>
 
 #### Query cost
