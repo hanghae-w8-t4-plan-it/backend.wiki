@@ -30,9 +30,9 @@ where절에 index를 적용하여 쿼리 성능을 개선함
     <img src="https://user-images.githubusercontent.com/81502140/194059385-54d00de1-32c8-4954-8974-6c83d263207b.png" width="47%"/>
 </center>
 <center class="half">
-    <img src="https://user-images.githubusercontent.com/81502140/194234286-213134c1-fa0f-4d15-929d-81f1ef7e2d79.png" width="15%"/>
+    <img src="https://user-images.githubusercontent.com/81502140/194234286-213134c1-fa0f-4d15-929d-81f1ef7e2d79.png" width="17%"/>
 ->
-    <img src="https://user-images.githubusercontent.com/81502140/194234326-c3c8ddd3-8df5-4db0-973f-d1114135d67d.png" width="15%"/>
+    <img src="https://user-images.githubusercontent.com/81502140/194234326-c3c8ddd3-8df5-4db0-973f-d1114135d67d.png" width="17%"/>
 </center>
 
 ### test 상황
