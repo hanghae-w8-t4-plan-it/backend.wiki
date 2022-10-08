@@ -96,23 +96,19 @@ where절에 index를 적용하여 쿼리 성능을 개선함
 </center>
 
 #### Query cost
-* todo_list에서
-
-### index 제외 : 101.74
-
-### 단일 index
-1. member만 : 34.23<br>
-2. start_date만 : 113.64<br>
-3. member, start_date : 61.08
-
-### 복합 index(2개)
-1. member, start_date : 18.53<br>
-2. start_date, member : 67.75
+- todo_list에서
+  - index 제외 : 101.74
+  - 단일 index
+    - member만 : 34.23<br>
+    - start_date만 : 113.64<br>
+    - member, start_date : 61.08
+  - 복합 index(2개)
+    - member, start_date : 18.53<br>
+    - start_date, member : 67.75
 
 * todo에서
-
-### 단일 index(todo에서)
-4. is_achieved : 19.44(전체 상황에서 동일)
+  - 단일 index(todo에서)
+    - is_achieved : 19.44(전체 상황에서 동일)
 
 
 ## 3번 쿼리 - 좋아요 개수 조회(1번 join이 들어감)
