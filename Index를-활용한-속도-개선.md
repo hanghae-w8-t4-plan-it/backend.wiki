@@ -128,3 +128,6 @@ todo_list에서는 위에 비용이 적은 복합 index(2개, member, start_date
 ### 단일 index
 2. todo_list : 6.05
 
+## Visual Explain 다이어그램 정보
+![image](https://user-images.githubusercontent.com/81502140/195512485-bf1dc0cc-f55a-4edc-adc5-5cb6b7383d69.png)
+
